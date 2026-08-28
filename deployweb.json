@@ -4,7 +4,7 @@
   "framework": "static+serverless",
   "runtime": "v8",
   "outputDir": "dist",
-  "apiDir": "api",
+  "apiDir": "dist/api",
   "buildCommand": "npm run build",
   "routes": [
     {
